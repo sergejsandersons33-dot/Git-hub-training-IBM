@@ -1,2 +1,2 @@
 # Git-hub-training-IBM
-IBM  and Git hub Training 
+IBM  and Git hub Training
